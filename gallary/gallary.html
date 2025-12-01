@@ -1,0 +1,31 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallary</title>
+    <link rel="stylesheet" href="gallary.css">
+</head>
+
+<body>
+    <div class="gallery">
+        <img src="https://picsum.photos/id/1015/400/300" alt="Sample 1">
+        <img src="https://picsum.photos/id/1016/400/300" alt="Sample 2">
+        <img src="https://picsum.photos/id/1018/400/300" alt="Sample 3">
+        <img src="https://picsum.photos/id/1020/400/300" alt="Sample 4">
+    </div>
+    <div class="lightbox" id="lightbox">
+        <span class="close" onclick="closelightbox()"> &times; </span>
+        <span class="prev" onclick="changeimage(-1)">&#10094;</span>
+        <img id="lightbox-image" src="">
+        <span class="next" onclick="changeimage(1)">&#10095;</span>
+    </div>
+
+
+
+
+
+    <script src="gallary.js"></script>
+</body>
+
+</html>
