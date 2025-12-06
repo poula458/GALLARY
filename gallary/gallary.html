@@ -8,11 +8,31 @@
 </head>
 
 <body>
-    <div class="gallery">
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href=#>Home</a>
+                </li>
+                <li>
+                    <a href="#gallery">Gallery</a>
+                    </li>   
+                <li>
+                    <a href="#">about</a>
+            </ul>
+        </nav>
+    </header>
+            <h1>Welcome to the Gallery</h1>
+    <section>
+    <div class="gallery" id="gallery">
         <img src="https://picsum.photos/id/1015/400/300" alt="Sample 1">
         <img src="https://picsum.photos/id/1016/400/300" alt="Sample 2">
         <img src="https://picsum.photos/id/1018/400/300" alt="Sample 3">
+    </div>
+    <div class="gallery">
         <img src="https://picsum.photos/id/1020/400/300" alt="Sample 4">
+        <img src="https://picsum.photos/id/1021/400/300" alt="Sample 5">
+        <img src="https://picsum.photos/id/1024/600/400" alt="Sample 6">
     </div>
     <div class="lightbox" id="lightbox">
         <span class="close" onclick="closelightbox()"> &times; </span>
@@ -20,9 +40,18 @@
         <img id="lightbox-image" src="">
         <span class="next" onclick="changeimage(1)">&#10095;</span>
     </div>
-
-
-
+    </section>
+    <section class="about">           
+<div class="about-content">
+    <div class="about-img"><img src="about.png" alt=""></div>
+    <div class="about-text">
+        <h2>About the Gallery</h2>
+        <p>This gallery showcases a collection of beautiful images sourced from Picsum Photos. Click on any image to view it in a larger format and navigate through the collection using the arrows.</p>
+        <a href="#" class="btn">read more</a>
+    </div>
+</div>
+    </section>
+<footer></footer>
 
 
     <script src="gallary.js"></script>

@@ -23,3 +23,10 @@ function changeimage(direction) {
     currentIndex = (currentIndex + direction + galleryImages.length) % galleryImages.length;
     showImage();
 }
+document.addEventListener('keydown', (event) => {
+    if (lightbox.style.display === 'flex') {    
+        if (event.key === 'ArrowRight')changeimage(1) ;
+        else if (event.key === 'ArrowLeft')changeimage(-1) ;
+        else if (event.key === 'Escape')closelightbox() ;           
+    }
+});            
